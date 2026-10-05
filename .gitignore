@@ -1,4 +1,10 @@
 install/
 logs/
+log/
 build/
 .vscode/
+
+.DS_Store
+._.DS_Store
+**/.DS_Store
+**/._.DS_Store
