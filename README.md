@@ -2,6 +2,7 @@
 
 ## Pre-requisites
 - ROS2 Jazzy installation
+- ssh key added to your GitHub: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 
 
 ## Installation
@@ -9,7 +10,7 @@
 Clone the repository with:
 
 ```bash
-git clone --recursive https://github.com/UoM-RSDP-Team-10/leosim_ws.git
+git clone --recursive git@github.com:UoM-RSDP-Team-10/leosim_ws.git
 ```
 Go into the workspace directory
 ```bash
